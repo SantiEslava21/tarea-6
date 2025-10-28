@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<!-- Declaración del tipo de documento HTML5 -->
+<html lang="es">
+<!-- Etiqueta raíz del documento, lang="es" indica que el contenido está en español -->
+
+<head>
+    <!-- Cabecera del documento - contiene metadatos y enlaces a recursos -->
+    <meta charset="UTF-8">
+    <!-- Define la codificación de caracteres como UTF-8 para soportar caracteres especiales -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Configura la vista para dispositivos móviles - escala inicial 1.0 y ancho del dispositivo -->
+    <title>Datepicker UI - Proyecto 6</title>
+    <!-- Título que aparece en la pestaña del navegador -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Enlace al archivo CSS externo que contiene todos los estilos -->
+</head>
+
+<body>
+    <!-- Cuerpo del documento - contiene todo el contenido visible -->
+    
+    <div class="container">
+        <!-- Contenedor principal que envuelve toda la interfaz -->
+        
+        <h1>Datepicker UI</h1>
+        <!-- Título principal de la página -->
+        
+        <div class="date-input-container">
+            <!-- Contenedor para el campo de entrada y el botón del calendario -->
+            <input type="text" class="date-input" placeholder="dd / mm / yyyy">
+            <!-- 
+                Campo de entrada de texto para la fecha:
+                - type="text": Campo de texto estándar
+                - class="date-input": Clase para aplicar estilos CSS
+                - placeholder: Texto guía que muestra el formato esperado
+            -->
+            <button class="datepicker-toggle">📅</button>
+            <!-- 
+                Botón con icono de calendario:
+                - class="datepicker-toggle": Clase para estilos
+                - 📅: Emoji de calendario como icono visual
+                - En una versión funcional, este botón mostraría/ocultaría el calendario
+            -->
+        </div>
+        
+        <div class="calendar-container">
+            <!-- Contenedor principal del calendario -->
+            
+            <div class="calendar-header">
+                <!-- Cabecera del calendario - muestra mes/año y controles de navegación -->
+                <span class="month-year">Octubre 2025</span>
+                <!-- Muestra el mes y año actual del calendario -->
+                <div class="nav-buttons">
+                    <!-- Contenedor para los botones de navegación -->
+                    <button class="nav-button">&lt;</button>
+                    <!-- Botón para ir al mes anterior (símbolo menor que) -->
+                    <button class="nav-button">&gt;</button>
+                    <!-- Botón para ir al mes siguiente (símbolo mayor que) -->
+                </div>
+            </div>
+            
+            <table class="calendar">
+                <!-- Tabla que representa la estructura del calendario -->
+                
+                <thead>
+                    <!-- Encabezado de la tabla - días de la semana -->
+                    <tr>
+                        <!-- Fila de la tabla -->
+                        <th>S</th>  <!-- Domingo (Sunday) -->
+                        <th>M</th>  <!-- Lunes (Monday) -->
+                        <th>T</th>  <!-- Martes (Tuesday) -->
+                        <th>W</th>  <!-- Miércoles (Wednesday) -->
+                        <th>T</th>  <!-- Jueves (Thursday) -->
+                        <th>F</th>  <!-- Viernes (Friday) -->
+                        <th>S</th>  <!-- Sábado (Saturday) -->
+                    </tr>
+                </thead>
+                
+                <tbody>
+                    <!-- Cuerpo de la tabla - contiene los días del mes -->
+                    
+                    <!-- Primera fila: últimos días del mes anterior y primeros de octubre -->
+                    <tr>
+                        <td class="other-month">29</td>  <!-- Día del mes anterior (septiembre) -->
+                        <td class="other-month">29</td>  <!-- Día del mes anterior (septiembre) -->
+                        <td class="other-month">30</td>  <!-- Día del mes anterior (septiembre) -->
+                        <td>1</td>  <!-- 1 de octubre -->
+                        <td>2</td>  <!-- 2 de octubre -->
+                        <td>3</td>  <!-- 3 de octubre -->
+                        <td>4</td>  <!-- 4 de octubre -->
+                    </tr>
+                    
+                    <!-- Segunda fila: primera semana completa de octubre -->
+                    <tr>
+                        <td>5</td>  <!-- 5 de octubre -->
+                        <td>6</td>  <!-- 6 de octubre -->
+                        <td>7</td>  <!-- 7 de octubre -->
+                        <td>8</td>  <!-- 8 de octubre -->
+                        <td>9</td>  <!-- 9 de octubre -->
+                        <td>10</td> <!-- 10 de octubre -->
+                        <td>11</td> <!-- 11 de octubre -->
+                    </tr>
+                    
+                    <!-- Tercera fila: segunda semana de octubre -->
+                    <tr>
+                        <td>12</td> <!-- 12 de octubre -->
+                        <td>13</td> <!-- 13 de octubre -->
+                        <td>14</td> <!-- 14 de octubre -->
+                        <td>15</td> <!-- 15 de octubre -->
+                        <td>16</td> <!-- 16 de octubre -->
+                        <td>17</td> <!-- 17 de octubre -->
+                        <td>18</td> <!-- 18 de octubre -->
+                    </tr>
+                    
+                    <!-- Cuarta fila: tercera semana de octubre -->
+                    <tr>
+                        <td>19</td> <!-- 19 de octubre -->
+                        <td>20</td> <!-- 20 de octubre -->
+                        <td>21</td> <!-- 21 de octubre -->
+                        <td>22</td> <!-- 22 de octubre -->
+                        <td>23</td> <!-- 23 de octubre -->
+                        <td>24</td> <!-- 24 de octubre -->
+                        <td>25</td> <!-- 25 de octubre -->
+                    </tr>
+                    
+                    <!-- Quinta fila: última semana de octubre -->
+                    <tr>
+                        <td>26</td> <!-- 26 de octubre -->
+                        <td>27</td> <!-- 27 de octubre -->
+                        <td>28</td> <!-- 28 de octubre -->
+                        <td>29</td> <!-- 29 de octubre -->
+                        <td>30</td> <!-- 30 de octubre -->
+                        <td>31</td> <!-- 31 de octubre -->
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+    </div>
+    <!-- Fin del contenedor principal -->
+    
+</body>
+<!-- Fin del cuerpo del documento -->
+</html>
+<!-- Fin del documento HTML -->
